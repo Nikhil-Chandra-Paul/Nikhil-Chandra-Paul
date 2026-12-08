@@ -1,27 +1,27 @@
-<p align="right"> <img src="https://komarev.com/ghpvc/?username=Nikhil-Chandra-Paul" /alt="Nikhil_Paul" /> </p>
-<p align="center">
-<br><img src="Developer.gif" width="400px"><br/><br/>
+# Nikhil Bandhanadham
 
-<h2 align="center">Hi 👋, I'm Paul :)</h2>
+Platform Engineer at Booking.com. Previously at Arcesium.
 
-<br>
-<div align="center">
-<a href="https://www.linkedin.com/in/nikhil-chandra-paul/">
-  <img align="center" alt="LinkdeIN" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>&nbsp;&nbsp;&nbsp;
+I work on Kubernetes-based compute platforms, backend services and reliability tooling.
+My interests include job scheduling, serverless infrastructure, and making production
+systems easier to operate and debug.
 
-<a href="https://leetcode.com/nikhil_paul/">
-  <img align="center" alt="Leetcode" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/leetcode.svg" />
-</a>&nbsp;&nbsp;&nbsp;
-  
-<a href="mailto:nikhilchandrapaul.bncp@gmail.com">
-  <img align="center" alt="Email" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.11.0/icons/gmail.svg" />
-</a>&nbsp;&nbsp;&nbsp;&nbsp;
+## Selected project
 
-<a href="https://www.instagram.com/nikhil_chandra_paul/">
-  <img align="center" alt="Instagram" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
-</a>&nbsp;&nbsp;&nbsp;
+### [Node.js log–trace correlation](https://github.com/Nikhil-Chandra-Paul/nodejs-otel-log-trace-correlation)
 
-</div >
-<br>  
-<br> 
+A focused demo built from scratch to connect application logs with their traces using
+OpenTelemetry and Winston. Includes a custom OTLP log transport and local tests for
+correlation fields, concurrent async context isolation, and timestamp encoding.
+
+Run the tests without a cloud account. The README explains the setup and the demo's
+limitations; this is not a production logging pipeline.
+
+## Tools I work with
+
+- **Languages:** Go, Python, Java
+- **Platforms:** Kubernetes, Knative, AWS, Linux
+- **Backend and data:** FastAPI, PostgreSQL, KEDA, Delta Lake
+- **Observability:** Grafana, Mimir, OpenTelemetry
+
+[LinkedIn](https://www.linkedin.com/in/nikhil-chandra-paul/) · [LeetCode](https://leetcode.com/nikhil_paul/)
