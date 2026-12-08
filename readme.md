@@ -10,7 +10,7 @@ I build compute platforms and the tools that make them easier to operate.
 
 ---
 
-### Selected work
+### Projects
 
 **[Connecting logs to traces ↗](https://github.com/Nikhil-Chandra-Paul/nodejs-otel-log-trace-correlation)**
 
