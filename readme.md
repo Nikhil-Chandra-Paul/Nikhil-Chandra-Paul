@@ -1,8 +1,12 @@
-<sub>PLATFORM ENGINEERING · BACKEND SYSTEMS · OBSERVABILITY</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg">
+  <img alt="Nikhil Bandhanadham — Platform Engineer" src="assets/profile-light.svg" width="100%">
+</picture>
 
-# Nikhil Bandhanadham
+<br>
 
-I build compute platforms and the tools that make them easier to operate.
+I build compute platforms—and the tools that make them easier to operate.
 
 **Booking.com** · Platform Engineer &nbsp; / &nbsp; Previously **Arcesium**
 
@@ -12,21 +16,23 @@ I build compute platforms and the tools that make them easier to operate.
 
 ### Projects
 
-**[Connecting logs to traces ↗](https://github.com/Nikhil-Chandra-Paul/nodejs-otel-log-trace-correlation)**
+**[Logs, meet traces. ↗](https://github.com/Nikhil-Chandra-Paul/nodejs-otel-log-trace-correlation)**
 
-An independent Node.js demo connecting application logs to their traces through a custom
-OTLP transport. Local tests cover correlation, concurrent async context isolation and
-timestamp encoding—no cloud account required.
+When a request fails, the trace shows where. The logs explain what happened.
+This Node.js demo connects the two through a custom OTLP transport.
 
-`Node.js` &nbsp; `OpenTelemetry` &nbsp; `Winston` &nbsp; `OTLP`
+Built from scratch. Local tests cover correlation, async context isolation and timestamp
+encoding. No cloud account required.
 
-### Toolbox
+<sub>NODE.JS &nbsp; / &nbsp; OPENTELEMETRY &nbsp; / &nbsp; WINSTON &nbsp; / &nbsp; OTLP</sub>
 
-**Languages** &nbsp; Go · Python · Java<br>
-**Platforms** &nbsp; Kubernetes · Knative · AWS · Linux<br>
-**Backend** &nbsp; FastAPI · PostgreSQL · KEDA · Delta Lake<br>
-**Observability** &nbsp; Grafana · Mimir · OpenTelemetry
+### Tools I work with
 
----
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | Go · Python · Java |
+| **Platforms** | Kubernetes · Knative · AWS · Linux |
+| **Backend** | FastAPI · PostgreSQL · KEDA · Delta Lake |
+| **Observability** | Grafana · Mimir · OpenTelemetry |
 
 <sub>Interested in job scheduling, serverless infrastructure and reliable systems. &nbsp; [LeetCode ↗](https://leetcode.com/nikhil_paul/)</sub>

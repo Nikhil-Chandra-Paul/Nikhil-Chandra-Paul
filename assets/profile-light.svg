@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Nikhil Bandhanadham — Platform Engineer</title>
+  <desc id="desc">An architectural nameplate with a custom nb monogram. Kubernetes platforms, backend systems and observability.</desc>
+  <rect x="1" y="1" width="1278" height="358" fill="#f5f5ef" stroke="#d5d8cc" stroke-width="2"/>
+  <path d="M40 0V360M1240 0V360M0 45H1280M0 315H1280M920 45V315" stroke="#d5d8cc" fill="none"/>
+  <g stroke="#65695d" stroke-width="2"><path d="M34 45H46M40 39V51M1234 45H1246M1240 39V51M34 315H46M40 309V321M1234 315H1246M1240 309V321"/></g>
+  <text x="72" y="29" fill="#65695d" font-family="Consolas,monospace" font-size="15" letter-spacing="2">PLATFORM ENGINEER</text>
+  <text x="72" y="155" fill="#20231d" font-family="Helvetica,Arial,sans-serif" font-size="84" letter-spacing="-5">Nikhil</text>
+  <text x="72" y="250" fill="#20231d" font-family="Helvetica,Arial,sans-serif" font-size="84" letter-spacing="-5">Bandhanadham<tspan fill="#476525">.</tspan></text>
+  <rect x="964" y="84" width="232" height="192" fill="none" stroke="#d5d8cc"/>
+  <text x="987" y="218" fill="#476525" font-family="Helvetica,Arial,sans-serif" font-size="132" font-weight="600" letter-spacing="-12">nb.</text>
+  <text x="72" y="344" fill="#65695d" font-family="Consolas,monospace" font-size="15" letter-spacing="1">KUBERNETES / BACKEND SYSTEMS / OBSERVABILITY</text>
+</svg>
