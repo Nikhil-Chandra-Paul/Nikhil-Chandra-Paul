@@ -1,8 +1,8 @@
 <a href="https://nikhil-chandra-paul.github.io/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg?v=3">
-  <img alt="Nikhil Bandhanadham — Platform Engineer" src="assets/profile-light.svg?v=3" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-helm-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-helm-light.svg">
+  <img alt="Nikhil Bandhanadham — Platform Engineer" src="assets/profile-helm-light.svg" width="100%">
 </picture>
 </a>
 
